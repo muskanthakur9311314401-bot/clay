@@ -186,7 +186,7 @@ export default function Contact() {
                       </div>
                       <div>
                         <p className="text-sm font-medium text-foreground">Email</p>
-                        <p className="text-sm text-muted-foreground">hello@terra.studio</p>
+                        <p className="text-sm text-muted-foreground">hello@qbitlogclay.com</p>
                       </div>
                     </div>
                     <div className="flex items-start gap-4">

@@ -24,7 +24,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       >
         <nav className="container mx-auto flex items-center justify-between px-6 py-5">
           <Link to="/" className="font-serif text-2xl font-semibold tracking-wide text-foreground">
-            Terra<span className="text-primary">.</span>Studio
+            qbitlog<span className="text-primary"> </span>clay
           </Link>
 
           {/* Desktop nav */}
@@ -87,7 +87,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <div className="container mx-auto px-6 py-16">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div>
-              <h3 className="font-serif text-xl mb-4">Terra<span className="text-primary">.</span>Studio</h3>
+              <h3 className="font-serif text-xl mb-4">qbitlog<span className="text-primary"> </span>clay</h3>
               <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
                 Sculpting the earth for modern living. Each piece is handmade with intention, 
                 shaped by time, fire, and touch.
@@ -118,8 +118,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   <a href="#" className="text-foreground hover:text-primary transition-colors duration-200">Pinterest</a>
                 </li>
                 <li>
-                  <a href="mailto:hello@terra.studio" className="text-foreground hover:text-primary transition-colors duration-200">
-                    hello@terra.studio
+                  <a href="mailto:hello@qbitlogclay.com" className="text-foreground hover:text-primary transition-colors duration-200">
+                    hello@qbitlogclay.com
                   </a>
                 </li>
               </ul>
@@ -127,7 +127,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </div>
           <div className="border-t border-border mt-12 pt-8 text-center">
             <p className="text-xs text-muted-foreground tracking-wide">
-              © 2026 Terra.Studio — Handmade with earth, fire &amp; intention
+              © 2026 qbitlog clay — Handmade with earth, fire &amp; intention
             </p>
           </div>
         </div>

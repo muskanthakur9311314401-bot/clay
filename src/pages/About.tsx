@@ -22,7 +22,7 @@ export default function About() {
                 </h1>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Terra.Studio was born from a decade-long calling that finally became too loud to ignore. 
+                    qbitlog clay was born from a decade-long calling that finally became too loud to ignore. 
                     After 15 years in architecture, our founder traded blueprints for clay, discovering that 
                     the most meaningful structures aren't buildings — they're the vessels we hold daily.
                   </p>
@@ -118,7 +118,7 @@ export default function About() {
                 <div className="rounded-2xl overflow-hidden aspect-[4/3]">
                   <img
                     src={studioImg}
-                    alt="Terra.Studio ceramic workshop interior"
+                    alt="qbitlog clay ceramic workshop interior"
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#faf5f0" stroke="#8b6f47" stroke-width="2"/>
+  
+  <!-- Pottery vessel shape -->
+  <g>
+    <!-- Main vessel body -->
+    <ellipse cx="100" cy="85" rx="35" ry="40" fill="#d4a574" stroke="#8b6f47" stroke-width="2"/>
+    
+    <!-- Vessel neck -->
+    <path d="M 80 50 Q 80 35 100 32 Q 120 35 120 50" fill="none" stroke="#8b6f47" stroke-width="2"/>
+    
+    <!-- Vessel rim -->
+    <ellipse cx="100" cy="32" rx="22" ry="6" fill="#c49562" stroke="#8b6f47" stroke-width="1.5"/>
+    
+    <!-- Handle left -->
+    <path d="M 80 60 Q 65 70 68 90" fill="none" stroke="#8b6f47" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Handle right -->
+    <path d="M 120 60 Q 135 70 132 90" fill="none" stroke="#8b6f47" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Texture lines on vessel -->
+    <path d="M 85 70 Q 100 68 115 70" fill="none" stroke="#a89570" stroke-width="1" opacity="0.6"/>
+    <path d="M 83 85 Q 100 83 117 85" fill="none" stroke="#a89570" stroke-width="1" opacity="0.6"/>
+    <path d="M 82 100 Q 100 98 118 100" fill="none" stroke="#a89570" stroke-width="1" opacity="0.6"/>
+  </g>
+  
+  <!-- Decorative dots (earth elements) -->
+  <circle cx="55" cy="130" r="3" fill="#8b6f47" opacity="0.5"/>
+  <circle cx="145" cy="135" r="3" fill="#8b6f47" opacity="0.5"/>
+  <circle cx="100" cy="155" r="2.5" fill="#8b6f47" opacity="0.4"/>
+  
+  <!-- Studio name initials or mark -->
+  <text x="100" y="170" font-family="Georgia, serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#8b6f47" opacity="0.8">TS</text>
+</svg>

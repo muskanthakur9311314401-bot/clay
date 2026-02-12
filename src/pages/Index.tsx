@@ -33,7 +33,7 @@ const Index = () => {
   return (
     <Layout>
       {/* SEO */}
-      <title>Terra.Studio — Handmade Clay Decor for Modern Living</title>
+      <title>qbitlog clay — Handmade Clay Decor for Modern Living</title>
       <meta
         name="description"
         content="Discover artisanal handmade clay vases, wall art, and sculptural objects. Each piece is sculpted by hand and fired in our studio."
